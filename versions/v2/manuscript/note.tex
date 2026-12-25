@@ -1,0 +1,184 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Counterexamples to the leaf-root edge-deletion conjecture},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Non-induced inherent graphs; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Counterexamples to Gurvich, Krnc, Milani\v{c} and Vyalyi's leaf-root edge-deletion conjecture}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore;\\\small ChronoAI Pte Ltd, Singapore}
+\date{20 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We refute Conjecture~6.4 of Gurvich, Krnc, Milani\v{c} and Vyalyi
+(\emph{Non-induced inherent graphs}, arXiv:2611.06636v1, Section~6, p.~21)
+by attaching short branches to a path.
+For a path with distinct roots, the first at an endpoint, deleting the
+edge at the first root preserves inherence exactly when the second root
+lies within one edge of an endpoint of the surviving path.
+In every negative case we determine the minimum order of a confining
+tree and show that this tree is unique up to isomorphism.
+\end{abstract}
+
+\section{The deletion question}
+Gurvich, Krnc, Milani\v{c} and Vyalyi~\cite[Conjecture~6.4, p.~21]{gkmv}
+propose the following generalization of their result for paths rooted
+at both ends.
+\begin{quote}
+``Let $(H,s,t)$ be a two-rooted inherent graph such that $s\ne t$,
+$d_H(s)=1$, and let $H'$ be obtained from $H$ by deleting the unique
+edge incident with $s$. Then $(H',s,t)$ is inherent.''
+\end{quote}
+Here $d_H(s)$ denotes degree. Already a six-vertex path gives a
+counterexample. The decisive issue is where the second root can lie
+on a longest path in a host that lacks the intact path.
+
+We use the non-induced conventions of~\cite[Section~1.2, pp.~4--5]{gkmv}.
+Graphs are finite, simple and undirected. A copy of a graph $H$ with
+specified roots $s,t$ in a graph $G$ is an injective adjacency-preserving
+map $f$ into $G$. Extra edges are allowed. An extension consists of
+distinct vertices $x,y$ outside the image, adjacent to $f(s),f(t)$,
+respectively. It is closable if a path joins $x$ to $y$ after deletion
+of the entire image. A copy is avoidable if every extension is closable,
+in particular if there is no extension. The rooted graph is inherent if
+every host containing a copy contains an avoidable one. A host containing
+a copy but no avoidable copy confines the rooted graph.
+
+\section{Which root positions survive?}
+Write the intact path in the order $s,v_0,\ldots,v_L$, and let $t=v_i$.
+Deletion of $sv_0$ leaves the isolated root $s$ and a path of length $L$.
+Reversing this latter path interchanges positions $i$ and $L-i$.
+A branch of length two at a vertex $u$ consists of fresh vertices $p,q$
+and edges $up,pq$.
+
+\begin{theorem}\label{main}
+Let $L\ge0$ and $0\le i\le L$ be integers. The path on successive
+vertices $s,v_0,\dots,v_L$ rooted at $s,v_i$ is inherent. After deletion
+of $sv_0$, with all vertices and roots retained, it is inherent if and
+only if $a=\min\{i,L-i\}\le1$.
+
+If $a\ge2$, the minimum order of a confining tree for the deleted graph
+is $L+1+4r$, where $r=|\{i,L-i\}|$. Up to isomorphism the unique
+minimizer is the path $v_0,\ldots,v_L$ with two branches of length two
+attached at each distinct vertex in $\{v_i,v_{L-i}\}$.
+\end{theorem}
+
+\begin{proof}
+The intact path is inherent by~\cite[Definition~1.1, p.~2, and
+Theorem~3.1, p.~10]{gkmv}, since its first root is an endpoint.
+As in the proof of~\cite[Proposition~6.3, p.~21]{gkmv}, in any host
+containing the intact path we can delete the specified edge from an
+avoidable copy. Its vertex set and root images stay fixed, so the
+extensions and their closing paths stay the same.
+
+\paragraph{A criterion for confinement.}
+Consider a host $G$ containing the deleted graph. Fix any oriented
+path $Q=(u_0,\ldots,u_L)$ in $G$. Put $R=G-V(Q)$, which is nonempty
+because $G$ has at least $L+2$ vertices. The root $t$ maps to $u_i$,
+and the isolated root can go anywhere in $R$.
+We claim that $G$ confines the deleted graph exactly when, for every
+such $Q$, both conditions hold.
+\begin{enumerate}
+\item Every component of $R$ has at least two vertices.
+\item The vertex $u_i$ has neighbors in at least two components of $R$.
+\end{enumerate}
+Indeed, an isolated vertex of $R$ can serve as $s$ and forbids all
+extensions. If $u_i$ has no neighbor in $R$, again no extension exists.
+If all its neighbors in $R$ lie in one component $C$ of order at least
+two, place $s$ at a leaf $z$ of a spanning tree of $C$.
+Every extension has both ends in the connected graph $C-z$.
+Conversely, under the two conditions any choice of $z$ for $s$ has a
+neighbor $x$ in $R$, and $u_i$ has a neighbor $y$ in a component
+of $R$ different from that of $z$. These vertices give an extension
+that cannot close in $R-z$.
+
+\paragraph{Near an end.}
+Suppose $G$ confines the deleted graph. By the intact-path argument
+$G$ has no path of length $L+1$. Fix $Q$ and an end at distance $a$
+from $u_i$. If $a=0$, an exterior neighbor of $u_i$ lengthens $Q$.
+If $a=1$, take an exterior neighbor $y$ of $u_i$ and a neighbor $x$
+of $y$ in $R$, using the two conditions. Replacing the single edge to
+the nearer end by $u_i y x$ gives a path of length $L+1$.
+Both cases are impossible.
+
+\paragraph{The lower bound.}
+For $a\ge2$, apply the criterion to both orientations of a fixed path.
+Each of the $r$ possible root images needs two components of size at
+least two. In a tree every component outside the path has exactly one
+edge to it, by connectivity and acyclicity. Thus different images
+require disjoint pairs of components. This gives the asserted lower
+bound. Equality forces precisely two two-vertex components at each
+marked vertex and nothing else off the path, which determines the tree.
+
+\paragraph{Attainment.}
+In the proposed tree put $b=L-a$. The marked vertices $v_a,v_b$
+are joined by a segment of length $b-a$, possibly zero. If $a=b$,
+there are four arms at the common vertex, of lengths $a,a,2,2$.
+Every path of length $L=2a$ uses two whole arms of length $a$, leaving
+two arms of length at least two.
+
+If $a<b$, each marked vertex has three arms away from the joining
+segment, of lengths $a,2,2$. A path confined to one side has length
+at most $2a<L$. A path using the joining segment has length at most
+$2a+(b-a)=L$, with equality only for a full arm of length $a$ on
+each side and the whole segment. This includes all ties when $a=2$.
+In either case a path of length $L$ puts the second root at a marked
+vertex in either orientation. The unused arms all have length at least
+two, and at least two meet that vertex. The original path and any unused
+vertex give a copy, and the criterion proves confinement.
+\end{proof}
+
+\section{Consequences and verification}
+The endpoint case recovers~\cite[Proposition~6.3]{gkmv}. For
+$L=2k$ and $i=k\ge2$, the criterion also gives the whole family of
+stars with $m\ge4$ arms of length $k$. Every path of length $2k$
+uses two complete arms and leaves at least two others at its midpoint.
+The criterion requires at least four vertices outside the path in
+\emph{any} confining graph. Thus the minimum order $2k+5$ in this
+midpoint case holds even among arbitrary hosts.
+
+In particular take $k=2$ and $m=4$. Label the intact path $0,1,\ldots,5$
+with roots $0,3$. In the tree with center $0$ and arms $(0,1,2)$,
+$(0,3,4)$, $(0,5,6)$ and $(0,7,8)$, the tuple $(5,2,1,0,3,4)$
+embeds the graph obtained by deleting $01$. The extension vertices
+$6,7$ are separated by removal of the copy. Theorem~\ref{main}
+accounts for every copy and shows that six is the least possible
+order of a path counterexample. The roots lie in different components
+after deletion. Conjecture~6.1 of~\cite[p.~20]{gkmv} concerns adding
+a disjoint summand with neither root and is outside this classification.
+
+The declaration \texttt{GurvichLeafRootEdgeDeletionRefutation.result}
+in the \href{https://github.com/the-omega-institute/trureturing/blob/e9b12b77e53fefdaa40d33b724a78de42f689c83/D5/S3/Combinatorics/Graph/Walks/GurvichLeafRootEdgeDeletionRefutation.lean}{pinned Lean source}
+refutes the finite deletion implication using this six-vertex path
+and nine-vertex host. The classification and extremal results have
+the written proof above. The accompanying program checks examples
+by enumerating copies and testing connectivity outside each copy.
+
+\begin{thebibliography}{9}
+\bibitem{gkmv}
+V.~Gurvich, M.~Krnc, M.~Milani\v{c} and M.~Vyalyi,
+\emph{Non-induced inherent graphs}, arXiv:2611.06636v1 (2026).
+\url{https://arxiv.org/abs/2611.06636v1}.
+
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}

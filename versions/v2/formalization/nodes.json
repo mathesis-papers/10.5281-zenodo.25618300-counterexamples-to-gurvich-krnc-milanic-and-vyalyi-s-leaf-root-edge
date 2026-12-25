@@ -1,0 +1,41 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:gurvich-krnc-milanic-vyalyi-2026-leaf-root-edge-deletion:2:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "e9b12b77e53fefdaa40d33b724a78de42f689c83",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/e9b12b77e53fefdaa40d33b724a78de42f689c83/D5/S3/Combinatorics/Graph/Walks/GurvichLeafRootEdgeDeletionRefutation.lean"
+      },
+      "lineage": "collected:gurvich-krnc-milanic-vyalyi-2026-leaf-root-edge-deletion:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "gurvich-krnc-milanic-vyalyi-2026-leaf-root-edge-deletion",
+      "scope": "in_scope",
+      "statement": "Let $L\\ge0$ and $0\\le i\\le L$ be integers. The path on successive\nvertices $s,v_0,\\dots,v_L$ rooted at $s,v_i$ is inherent. After deletion\nof $sv_0$, with all vertices and roots retained, it is inherent if and\nonly if $a=\\min\\{i,L-i\\}\\le1$.\n\nIf $a\\ge2$, the minimum order of a confining tree for the deleted graph\nis $L+1+4r$, where $r=|\\{i,L-i\\}|$. Up to isomorphism the unique\nminimizer is the path $v_0,\\ldots,v_L$ with two branches of length two\nattached at each distinct vertex in $\\{v_i,v_{L-i}\\}$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Counterexamples to Gurvich, Krnc, Milanič and Vyalyi's leaf-root edge-deletion conjecture",
+      "toolchain": null,
+      "version": 2,
+      "work": "gurvich-krnc-milanic-vyalyi-2026-leaf-root-edge-deletion"
+    }
+  ]
+}

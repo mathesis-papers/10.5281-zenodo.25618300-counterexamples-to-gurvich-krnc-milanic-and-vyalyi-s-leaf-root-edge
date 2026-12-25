@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 53031,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "aba2f4fb7ea8b2750cbbdc19417c0c3d19022c2bcc32da0ae62ac8fe46458b17",
+      "sha256": "aba2f4fb7ea8b2750cbbdc19417c0c3d19022c2bcc32da0ae62ac8fe46458b17"
+    },
+    "source": {
+      "bytes": 7889,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "9fbcf6c0aa35b964966ee9a238a82d631d20e63fa06537a427dbd0d7518eeb5c",
+      "sha256": "9fbcf6c0aa35b964966ee9a238a82d631d20e63fa06537a427dbd0d7518eeb5c"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We refute Conjecture 6.4 of Gurvich, Krnc, Milanič and Vyalyi (Non-induced inherent graphs, arXiv:2611.06636v1, Section 6, p. 21) by attaching short branches to a path. For a path with distinct roots, the first at an endpoint, deleting the edge at the first root preserves inherence exactly when the second root lies within one edge of an endpoint of the surviving path. In every negative case we determine the minimum order of a confining tree and show that this tree is unique up to isomorphism.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 2,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "e9b12b77e53fefdaa40d33b724a78de42f689c83",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/e9b12b77e53fefdaa40d33b724a78de42f689c83/D5/S3/Combinatorics/Graph/Walks/GurvichLeafRootEdgeDeletionRefutation.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 53031,
+      "sha256": "aba2f4fb7ea8b2750cbbdc19417c0c3d19022c2bcc32da0ae62ac8fe46458b17",
+      "url": "/api/v1/collected-papers/gurvich-krnc-milanic-vyalyi-2026-leaf-root-edge-deletion/files/pdf?version=2"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-25T01:37:50.775390196Z",
+    "record": "gurvich-krnc-milanic-vyalyi-2026-leaf-root-edge-deletion",
+    "repository_name": "10.5281-zenodo.25618300-counterexamples-to-gurvich-krnc-milanic-and-vyalyi-s-leaf-root-edge",
+    "source": {
+      "bytes": 7889,
+      "sha256": "9fbcf6c0aa35b964966ee9a238a82d631d20e63fa06537a427dbd0d7518eeb5c",
+      "url": "/api/v1/collected-papers/gurvich-krnc-milanic-vyalyi-2026-leaf-root-edge-deletion/files/source?version=2"
+    },
+    "title": "Counterexamples to Gurvich, Krnc, Milanič and Vyalyi's leaf-root edge-deletion conjecture",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-25T01:37:50.775390196Z",
+        "revision": "2",
+        "version": 2,
+        "version_label": null
+      }
+    ],
+    "work": "gurvich-krnc-milanic-vyalyi-2026-leaf-root-edge-deletion"
+  }
+}

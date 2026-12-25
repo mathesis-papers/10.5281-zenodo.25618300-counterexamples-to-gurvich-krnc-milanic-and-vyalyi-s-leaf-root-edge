@@ -1,0 +1,23 @@
+{
+  "id": "gurvich-krnc-milanic-vyalyi-2026-leaf-root-edge-deletion",
+  "revision": 2,
+  "problem_ids": [
+    "gurvich-krnc-milanic-vyalyi-2026-leaf-root-edge-deletion"
+  ],
+  "topic": "Conjecture 6.4 on deleting a leaf-root edge in non-induced inherent graphs",
+  "title": "Counterexamples to Gurvich, Krnc, Milanič and Vyalyi's leaf-root edge-deletion conjecture",
+  "creators": [
+    {
+      "name": "Haobo Ma",
+      "affiliation": "ChronoAI Pte Ltd, Singapore"
+    },
+    {
+      "name": "Wenlin Zhang",
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"
+    }
+  ],
+  "abstract": "We refute Conjecture 6.4 of Gurvich, Krnc, Milanič and Vyalyi (Non-induced inherent graphs, arXiv:2611.06636v1, Section 6, p. 21) by attaching short branches to a path. For a path with distinct roots, the first at an endpoint, deleting the edge at the first root preserves inherence exactly when the second root lies within one edge of an endpoint of the surviving path. In every negative case we determine the minimum order of a confining tree and show that this tree is unique up to isomorphism.",
+  "summary": "For a surviving path of length L with root at position i from 0 to L, deletion destroys inherence exactly when min(i,L−i) ≥ 2. The unique smallest confining tree then has L+5 vertices at the midpoint and L+9 otherwise.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/e9b12b77e53fefdaa40d33b724a78de42f689c83/D5/S3/Combinatorics/Graph/Walks/GurvichLeafRootEdgeDeletionRefutation.lean"
+}
