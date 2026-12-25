@@ -5,13 +5,15 @@
 We refute Conjecture 6.4 of Gurvich, Krnc, Milanič and Vyalyi (Non-induced inherent graphs, arXiv:2611.06636v1, Section 6, p. 21) by attaching short branches to a path. For a path with distinct roots, the first at an endpoint, deleting the edge at the first root preserves inherence exactly when the second root lies within one edge of an endpoint of the surviving path. In every negative case we determine the minimum order of a confining tree and show that this tree is unique up to isomorphism.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25618301](https://doi.org/10.5281/zenodo.25618301)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25618300](https://doi.org/10.5281/zenodo.25618300)
 - License: CC-BY-4.0
 - Version: 2
 - Mathesis record: [gurvich-krnc-milanic-vyalyi-2026-leaf-root-edge-deletion](https://mathesis-omega-research.apps.chrono-ai.fun/papers/gurvich-krnc-milanic-vyalyi-2026-leaf-root-edge-deletion?version=2)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Counterexamples to Gurvich, Krnc, Milanič and Vyalyi's leaf-root edge-deletion conjecture. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/gurvich-krnc-milanic-vyalyi-2026-leaf-root-edge-deletion?version=2
+Haobo Ma, Wenlin Zhang (2026). Counterexamples to Gurvich, Krnc, Milanič and Vyalyi's leaf-root edge-deletion conjecture. Mathesis, version 2. https://doi.org/10.5281/zenodo.25618301
 
 ## Statement progress
 
